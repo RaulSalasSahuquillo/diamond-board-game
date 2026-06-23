@@ -1,0 +1,31 @@
+# Compiled binaries
+game_en
+game_es
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Build directories
+build/
+bin/
